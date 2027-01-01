@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 112">
+  <title>Day</title>
+  <style>
+    .dot { transform-origin:56px 56px; animation:float 3.8s ease-in-out infinite }
+    .eyes { transform-origin:44px 52px; animation:blink 5s infinite }
+    @keyframes float { 0%,100% {transform:translateY(2px) rotate(-3deg)} 50% {transform:translateY(-2px) rotate(4deg)} }
+    @keyframes blink { 0%,42%,46%,76%,80%,100% {transform:scaleY(1)} 44%,78% {transform:scaleY(.08)} 60% {transform:translateX(6px)} }
+    @media (prefers-reduced-motion: reduce) { .dot,.eyes {animation:none} }
+  </style>
+  <defs>
+    <radialGradient id="day" cx=".34" cy=".13" r=".89">
+      <stop stop-color="#FFE46B"/><stop offset=".54" stop-color="#F7C72E"/><stop offset="1" stop-color="#D99A0D"/>
+    </radialGradient>
+    <radialGradient id="eye" cx=".35" cy=".3" r=".77"><stop stop-color="#202339"/><stop offset="1" stop-color="#060e25"/></radialGradient>
+  </defs>
+  <g transform="translate(12.32 12.32) scale(.78)"><g class="dot">
+    <path fill="url(#day)" d="M25 29C28 8 50 0 66 15C87 10 102 27 98 46C114 63 104 83 86 87C80 106 60 114 44 100C24 106 8 91 13 70C-3 53 6 33 25 29Z"/>
+    <g class="eyes" fill="url(#eye)"><ellipse cx="34" cy="52" rx="5.1" ry="7.9"/><ellipse cx="55" cy="52" rx="5.1" ry="7.9"/></g>
+  </g>
+</g></svg>
